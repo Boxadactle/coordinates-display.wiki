@@ -14,4 +14,4 @@ Coordinates Display is very easy to use. This wiki is here to show you how to us
 
 [Coordinates GUI](https://github.com/Boxadactle/coordinates-display/wiki/Coordinates-GUI)
 
-[Keybinds]()
+[Keybinds](https://github.com/Boxadactle/coordinates-display/wiki/Keybinds)
