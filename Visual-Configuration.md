@@ -30,3 +30,19 @@ This option will control where the HUD will render on the screen. To move the HU
 Example:
 
 ![changing position](https://boxadactle.github.io/img/coordinates-display/configuration/visual/change_position.gif)
+
+## Padding
+
+![padding](https://boxadactle.github.io/img/coordinates-display/configuration/visual/padding.png)
+
+This option controls how much space there will be between the edge of the HUD and the content of the HUD. Setting this number too high will cause all of the content to be displayed off the screen.
+
+**Default**: 5
+
+## Text Padding
+
+![text padding](https://boxadactle.github.io/img/coordinates-display/configuration/visual/text_padding.png)
+
+This option controls how much space there will be between the different blocks of text on the HUD. Setting this number too high will cause the chunk data to render off of the screen.
+
+**Default**: 10
