@@ -10,7 +10,7 @@ Coordinates Display is a simple Fabric mod that displays your Coordinates as an 
 
 Coordinates Display is very easy to use. This wiki is here to show you how to use it. 
 
-[Customizing]()
+[Configuration](/Configuration)
 
 [Coordinates GUI]()
 
