@@ -1,1 +1,17 @@
-Coming soon...
+# Coordinates Display
+
+## Overview
+
+Coordinates Display is a simple Fabric mod that displays your Coordinates as an HUD in-game. It displays your X, Y, Z, Chunk X, Chunk Z, Biome, and Direction.
+
+![overlay](https://boxadactle.github.io/img/coordinates-display/coordinates_hud.png)
+
+## How to use
+
+Coordinates Display is very easy to use. This wiki is here to show you how to use it. 
+
+[Customizing]()
+
+[Coordinates GUI]()
+
+[Keybinds]()
