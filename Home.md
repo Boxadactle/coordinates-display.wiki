@@ -12,6 +12,6 @@ Coordinates Display is very easy to use. This wiki is here to show you how to us
 
 [Configuration](https://github.com/Boxadactle/coordinates-display/wiki/Configuration)
 
-[Coordinates GUI]()
+[Coordinates GUI](https://github.com/Boxadactle/coordinates-display/wiki/Coordinates-GUI)
 
 [Keybinds]()
