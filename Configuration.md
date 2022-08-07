@@ -193,3 +193,38 @@ This option controls whether your location of death and a button to copy your po
 This option controls whether your location of death should be sent to you in the chat (for only you to see) when you respawn.
 
 **Default**: yes 
+
+# Texts Configuration
+
+These options control different texts used by the mod. For example, when you click "send in chat message" in the coordinates gui, the mod will parse the text from this menu.
+
+![gui](https://boxadactle.github.io/img/coordinates-display/configuration/texts/gui.png)
+
+## Variables
+
+When parsed, there are a set of variables that will be inserted into the text. You can decide where the mod will insert these variables with the following text:
+
+* **{dimension}** will be replaced with the player's current dimension
+* **{x}** will be replaced with the player's current x position
+* **{y}** will be replaced with the player's current y position
+* **{z}** will be replaced with the player's current z position
+* **{direction}** will be replaced with the player's current direction
+* **{name}** will be replaced with the player's username
+
+**ALL NUMBERS WILL BE ROUNDED WITH 2 DECIMALS IF ENABLED IN VISUAL CONFIGURATION**
+
+## Position Chat Message
+
+![position](https://boxadactle.github.io/img/coordinates-display/configuration/texts/chatmessage.png)
+
+This option controls what will be sent in chat when "send in chat is pressed in the Coordinates GUI.
+
+**Default**: {x} {y} {z}
+
+## Copy Position Message
+
+![copy](https://boxadactle.github.io/img/coordinates-display/configuration/texts/coordsmessage.png)
+
+This option controls what will be copied to the clipboard when "copy" is pressed in the Coordinates GUI
+
+**Default**: {x}, {y}, {z}
