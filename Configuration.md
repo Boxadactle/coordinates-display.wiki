@@ -26,7 +26,7 @@ Here are some examples of how you could make your HUD look
 
 # Categories
 
-The configuration GUI is split into 4 categories: Visual settings, Rendering, Colors, and Death Position.
+The configuration GUI is split into 5 categories: Visual settings, Rendering, Colors, Death Position, and Texts.
 
 ![gui](https://boxadactle.github.io/img/coordinates-display/configuration/gui.png)
 
